@@ -1,4 +1,4 @@
-# Athenous for Spotify Ads
+# Spotify Ads Planner - Athenous
 
 Spotify ads: campaign review, audio script and reach plan. Paste your exports and get a short answer first, then the evidence behind it. No account is needed.
 
