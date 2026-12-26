@@ -1,0 +1,16 @@
+{
+  "name": "athenous-spotify-ads",
+  "owner": {
+    "name": "Athenous"
+  },
+  "metadata": {
+    "description": "Spotify ads: campaign review, audio script and reach plan."
+  },
+  "plugins": [
+    {
+      "name": "athenous-spotify-ads",
+      "source": "./",
+      "description": "Spotify ads: campaign review, audio script and reach plan. Works on the exports you paste, with no account. Optional: connect Athenous to read campaigns synced to your workspace. Not made or endorsed by Spotify."
+    }
+  ]
+}
